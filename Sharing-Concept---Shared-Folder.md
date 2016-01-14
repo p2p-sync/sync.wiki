@@ -1,5 +1,6 @@
 # Sharing Concept - Shared Folder
 
+The following scenario should use as an example whereas `Client1` resp. `Client2` belong to different users.
 ```
 
 Client 1
