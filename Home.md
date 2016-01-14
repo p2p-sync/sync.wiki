@@ -3,4 +3,4 @@
 
 ## Brainstorming and Discussions
 
-* Sharing Concept
+* [Sharing Concept](https://github.com/p2p-sync/sync/wiki/Sharing-Concept)
