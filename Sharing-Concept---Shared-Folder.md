@@ -113,4 +113,66 @@ This section applies to sharers having only read permissions
 
 
 ## Identifying files
-Since files are not stored on the same path on the owner's side and the sharer's side, files must be uniquely identified. Add the identification of the file to the object store.
+Since files are not stored on the same path on the owner's side and the sharer's side, files must be uniquely identified. Add the identification of the file to the object store:
+
+**Current Structure of the ObjectStore**
+```json
+
+{
+  "relative": "SomeHash",
+  "relative/path": "SomeOtherHash",
+  "relative/path/to": "SomeOtherHashToo",
+  "relative/path/to/the": "SomeHashOfTheDir",
+  "relative/path/to/the/file.txt": "someHashOverTheContent"
+}
+
+```
+
+### Proposed Structure of the ObjectStore
+
+Use a combination of two Maps:
+
+* **`Map<Key1, Value>` and `Map<Key2, Value>`**: Use two different maps, having `Key1` the path to the object (as before) and `Key2` an unique identifier for the file. Updates to the ObjectStore will result in updates in two different Maps and redundant data will be stored.
+* **`Map<Key1, Key2>` and `Map<Key2, Value>`**: Use two different maps, having `Key1` the path to the object (as before) and `Key2`an unique identifier for the file. Updates to the path (i.e. `Key1`) will result only in updates of one Map. Updating the unique identifier will not be necessary.
+
+Using such a data structure for the object store, files can change their paths but will still be mapped to the correct value (i.e. the object's information, such as sharers, versions, etc):
+
+**`Map<Key1, Key2>`**
+```json
+{
+  "relative": "UUID1",
+  "relative/path": "UUID2",
+  "relative/path/to": "UUID3",
+  "relative/path/to/the": "UUID4",
+  "relative/path/to/the/file.txt": "UUID5"
+}
+
+```
+
+**`Map<Key2, Value>`**
+```json
+{
+  "UUID1": "hashToObject",
+  "UUID2": "hashToObject",
+  "UUID3": "hashToObject",
+  "UUID4": "hashToObject",
+  "UUID5": "hashToObject"
+}
+
+```
+
+### Sharing files which are uniquely identified
+Each client maintains the first map, i.e. the information which path belongs to which unique file (UUID) and does not share this information but with his user's clients. Adding, modifying, moving and deleting files will happen as before, i.e. sending `CreateEvent`, `ModifyEvent`, `MoveEvent` and `DeleteEvent` to each other.
+
+* **Adding a sharer**: Send a `ShareElementEvent` to one of the other user's client, containing the UUID of the file. This file is created in the `sharedWithMe` folder. Chunks can be requested by sending `SharedChunkRequest`s containing the UUID of the file.
+* **Moving a file on the owner side**: The file is moved on the owner's clients (as before), no event is sent to other users' clients. 
+* **Moving a file on the sharer side**: The file is moved, no events are propagated to the original owner.
+* **Deleting a file**: The file is removed and a `DeleteSharedElementRequest` is sent to all clients, incl. sharers. 
+
+By such an isolation of any filesystem's structure of different users, maintaining consistency will become much easier. Only the creation, modification and deletion of files have to be propagated to other users. Due to the identification with unique identifiers, these events are independent of a particular location on the filesystem. Issues with creating large nested folders on the sharer side will therefore not be present. 
+
+
+
+
+
+
