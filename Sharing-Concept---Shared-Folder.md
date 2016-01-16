@@ -172,7 +172,8 @@ Each client maintains the first map, i.e. the information which path belongs to 
 By such an isolation of any filesystem's structure of different users, maintaining consistency will become much easier. Only the creation, modification and deletion of files have to be propagated to other users. Due to the identification with unique identifiers, these events are independent of a particular location on the filesystem. Issues with creating large nested folders on the sharer side will therefore not be present. 
 
 
-
+**Id Generation**
+To identify the files, we can not just use UUIDs per se, since they must be the same on each client. 
 
 
 
