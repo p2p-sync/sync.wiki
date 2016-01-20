@@ -35,6 +35,7 @@ Once all other object stores are retrieved, the master client merges them one-by
 After merging the object stores, the master will compare his own object store with the merged one, and delete all files he should have deleted resp. fetches all files he should have been downloaded before. If a fetch of a missing file is not possible from one client (e.g. the other client deleted a file in the synchronised folder while synchronising), the file is marked as deleted and removed from the masters disk.
 
 **Side note**: If the event aggregation would still be running here, such events would be propagated to other clients
+
 **Side note**: Since the object store is not updated in the time during the reconciliation step, any data loss is prevented due to the fact that only files are compared which are in the object store. Data loss is still possible, if a file is modified which has a different version on another client too, since the file is then fetched from the other client and its contents get overwritten (See https://github.com/p2p-sync/sync/issues/4)
 
 ### 5. Notify Clients about Result
