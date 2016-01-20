@@ -1,5 +1,9 @@
 # P2P Sync
 
+## Documentation
+
+* [Background Synchronisation Task](https://github.com/p2p-sync/sync/wiki/Synchronisation-Background-Task)
+
 
 ## Brainstorming and Discussions
 
