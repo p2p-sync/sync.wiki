@@ -1,5 +1,14 @@
 # Sharing Concept - Shared Folder
 
+## Overview
+
+* [Sharers having Write Permissions](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#sharers-having-write-permissions)
+* [Sharers having Read Permissions](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#sharers-having-read-permissions)
+* [Identifying files](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#identifying-files)
+  * [Structure of ObjectStore](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#proposed-structure-of-the-objectstore)
+  * [Sharing Uniquely Identified Files](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#sharing-files-which-are-uniquely-identified)
+
+## Scenario
 The following scenario should use as an example whereas `Client1` resp. `Client2` belong to different users.
 The shared folders are called `sharedWithMe` resp. `sharedWithMe2` to illustrate that these are different on each client. Finally, they will be called the same on all clients.
 
