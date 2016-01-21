@@ -1,6 +1,8 @@
 # Sharing Concept - Shared Folder
 
 The following scenario should use as an example whereas `Client1` resp. `Client2` belong to different users.
+The shared folders are called `sharedWithMe` resp. `sharedWithMe2` to illustrate that these are different on each client. Finally, they will be called the same on all clients.
+
 ```
 
 Client 1
