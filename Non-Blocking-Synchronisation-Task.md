@@ -22,10 +22,10 @@ that no file change event from another client is lost during the sync.
     will have updated his object store only after sending his object store to client1)
   - After merging is complete (client1), the event aggregator is started again and its local disk state is 
     compared. There, since the move is already made, a difference occurs between the merged and the actual 
-    object store: There are new files and but also new deleted ones. Client1 will have to check the content
-    hashes from the old (merged) object store and the actual object store to resolve such move events. Since 
-    we can not distinguish whether a modification is made on the client currently in merge due to the end 
-    user or due to a modification request, the move event will be propagated to all other clients again.
+    object store: There are new files and but also new deleted ones. Since we can not distinguish
+    whether a modification is made on the client currently in merge due to the end 
+    user or due to a modification request, the create resp. delete event will be propagated to
+    all other clients again.
   ```
 
 * **Incoming DeleteEvent**: 
