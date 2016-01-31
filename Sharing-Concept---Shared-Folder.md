@@ -4,7 +4,7 @@
 
 * [Using FileHash as FileID](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#using-the-filehash-as-file-id)
 * [Creating FileID on Initial ShareRequest](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#creating-a-file-id-on-initial-share-request)
-* [Creating FileID on Initial ShareRequest](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#file-ids-in-the-DHT)
+* [File IDs in the DHT](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#file-ids-in-the-dht)
 
 # Approaches of Identifying Files
 
