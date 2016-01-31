@@ -8,7 +8,7 @@ The client which receives the `ShareRequest` will then initiate a `FileDemandExc
 All own clients will persist the new sharer and the file id to their own object stores. 
 
 ## Why this approach is not chosen
-As also explained in (the overview of approaches)[https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder], there exists a scenario in which this approach is causing conflicts on the fileId. Imagine the following:
+As also explained in [the overview of approaches](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder), there exists a scenario in which this approach is causing conflicts on the fileId. Imagine the following:
 Two sets, each having two clients of the same user `(C11, C12)` and `(C21, C22)` are operating concurrently on 
 the  same file, i.e. are trying to share the same file to an user. Due to lost network messages, they are not 
 able to communicate with each other. Now, if they share the file, two different fileIds will be generated and 
