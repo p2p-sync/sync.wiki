@@ -2,6 +2,8 @@
 
 ## Overview
 
+* [Using FileHash as FileID](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#using-the-filehash-as-file-id)
+* [Creating FileID on Initial ShareRequest](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#creating-a-file-id-on-initial-share-request)
 
 # Approaches of Identifying Files
 
@@ -59,7 +61,7 @@ As we see in this example, the very same event would occur for the `sameHashFile
 
 ## Creating a File ID on initial share request
 
-The second approach makes use of the protocol for adding, modifying and removing files on the own clients: Sharing a file or directory should be equally handled, meaning that a file offering request has to be sent to all other own clients, making sure, that no other client is sharing the same file at the same time. 
+The [second approach](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-Initial-Sharing-Request) makes use of the protocol for adding, modifying and removing files on the own clients: Sharing a file or directory should be equally handled, meaning that a file offering request has to be sent to all other own clients, making sure, that no other client is sharing the same file at the same time. 
 
 Once this step has been accomplished, the `PathObject` from the ObjectStore is read and checked whether a file id is already existing (from an earlier share). If this did not happen beforehand, we can now safely create a new file id and send the `ShareRequest` (for the sharer's client (select only one)) and `FileSharedRequest` (for all own clients). 
 
