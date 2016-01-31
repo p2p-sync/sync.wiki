@@ -4,6 +4,7 @@
 
 * [Using FileHash as FileID](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#using-the-filehash-as-file-id)
 * [Creating FileID on Initial ShareRequest](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#creating-a-file-id-on-initial-share-request)
+* [Creating FileID on Initial ShareRequest](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#file-ids-in-the-DHT)
 
 # Approaches of Identifying Files
 
@@ -75,3 +76,7 @@ able to communicate with each other. Now, if they share the file, two different 
 therefore two different files on the sharer. 
 Updates made will be propagated only to one set of clients. Once both sets will get to know them, they get a conflict on the same file, having two different fileIds for the same original file.
 Therefore, a different approach had to be developed
+
+## File IDs in the DHT
+The third and implemented approach consists of storing file ids in the DHT.
+Read more about this approach [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT)
