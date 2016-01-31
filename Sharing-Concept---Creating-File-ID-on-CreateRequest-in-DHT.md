@@ -4,6 +4,13 @@ The third approach consists of sharing a generated, random UUID in the DHT.
 
 ## Overview
 
+* [Generating IDs](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#generating-ids)
+* [Exchanging IDs](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#exchanging-ids)
+* [Sharing](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#sharing)
+* [Unsharing](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#unsharing)
+* [Modifications on Owner Side](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#modifications-to-the-file-on-the-owner-side)
+* [Modifications on Sharer Side](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#modifications-to-the-file-on-the-sharer-side)
+
 ## Generating IDs
 File IDs are randomly generated on the initial `FilePushExchange` of a particular file. Then, before sending 
 the `FilePushRequest` to all other own clients, the ID is persisted in the DHT, using the as location key the 
@@ -30,6 +37,26 @@ He will then fetch all chunks until completion using the received FileID.
 Once the other user's client starts to persist chunks of shared files, he adds the FileId to the DHT on the 
 namespace for the own user. Then he starts to write the chunks received until completion.
 Until the client has fetched all chunks, he will ignore any generated `CreateEvent`s and `ModifyEvent`s for the own clients. There will only on `CreateEvent` propagated once the client got all chunks of a particular file.
+
+### Multiple Sharing Relations
+Since files can be shared with multiple users, there exists the possibility, that a file is shared with a client
+which already has the same file but shared from another user:
+
+```
+             Client 1
+          /            \
+         /              \
+        /                \
+    Client 2          Client 3
+        \                /
+         \              /
+          \            /
+             Client 4
+
+```
+
+Since files are identified by the same id over all sharers, Client 4 is able to detect that the same file 
+is already shared with him, accepting the `ShareRequest` but not fetching the file. 
 
 ## Unsharing
 Once a sharer should be removed from a particular file, the file's ID is fetched from the DHT again. Then an 
