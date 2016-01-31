@@ -7,6 +7,7 @@ The third approach consists of sharing a generated, random UUID in the DHT.
 * [Generating IDs](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#generating-ids)
 * [Exchanging IDs](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#exchanging-ids)
 * [Sharing](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#sharing)
+  * [Multiple Sharing Relations](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#multiple-sharing-relations)
 * [Unsharing](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#unsharing)
 * [Modifications on Owner Side](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#modifications-to-the-file-on-the-owner-side)
 * [Modifications on Sharer Side](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT#modifications-to-the-file-on-the-sharer-side)
