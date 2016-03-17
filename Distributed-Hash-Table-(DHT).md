@@ -1,5 +1,3 @@
-# Distributed Hash Table (DHT)
-
 Only some metadata is stored in the distributed hash table (DHT):
 * List of connected nodes
 * Salt of the user
