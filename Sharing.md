@@ -1,5 +1,3 @@
-# Sharing
-
 To share files and directories among different users participating in the same network, Sync provides
 a `SharingSyncer` which informs the sharer as well as the own nodes about a new access gain.
 
