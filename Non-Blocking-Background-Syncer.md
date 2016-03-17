@@ -1,5 +1,3 @@
-# Non-Blocking Synchronisation Task
-
 To avoid the procedure of electing a master client amongst all online clients, another approach for syncing 
 the client has to be developed. 
 
