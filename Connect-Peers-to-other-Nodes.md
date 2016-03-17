@@ -1,5 +1,3 @@
-# Connect Peers to other Nodes
-
 To connect a peer to other, already joined, nodes, a `BootstrapLocation` has to be provided in the 
 `ApplicationConfig`, specifying the IP address and the port of the other device:
 
