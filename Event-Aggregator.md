@@ -1,5 +1,3 @@
-# Event Aggregator
-
 The event aggregator periodically collects, modifies and finally aggregates file system events.
 After connecting an `INode`, it is started and running. It can be accessed as shown in the following example:
 
