@@ -1,6 +1,5 @@
 # Starting Peers as Bootstrap Nodes
 
-### Bootstrap Node
 To start peers as bootstrap nodes, i.e. as an initial peer to which other nodes may connect to join the network, 
 the `BootstrapLocation` should be set to `null`. When using the `ApplicationConfigFactory`, an appropriate method
 is provided:
