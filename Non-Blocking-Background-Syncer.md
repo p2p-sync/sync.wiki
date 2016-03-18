@@ -1,4 +1,4 @@
-> **Note**: This is part two of creating an approach for a background synchronisation task. Part one can be found [here](https://github.com/p2p-sync/sync/wiki/Synchronisation-Background-Task)
+> **Note**: This is part two (of two) of creating an approach for a background synchronisation task. Part one can be found [here](https://github.com/p2p-sync/sync/wiki/Synchronisation-Background-Task)
 
 To avoid the procedure of electing a master client amongst all online clients, another approach for syncing 
 the client has to be developed. 
