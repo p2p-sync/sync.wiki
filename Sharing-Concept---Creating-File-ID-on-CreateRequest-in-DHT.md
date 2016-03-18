@@ -1,4 +1,4 @@
-> **Note**: This is part three (of three) of creating a concept for file identifiers. Part one can be found [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Direct-Sharing), part two [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder#creating-a-file-id-on-initial-share-request).
+> **Note**: This is part three (of three) of creating a concept for file identifiers. Part one can be found [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Direct-Sharing), part two [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder).
 
 The third approach consists of sharing a generated, random UUID in the DHT. 
 
