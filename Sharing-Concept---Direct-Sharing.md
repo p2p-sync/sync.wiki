@@ -1,4 +1,4 @@
-> **Note**: This is part one (of three) of creating a concept for file identifiers. Part two can be found [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folde), part three [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT).
+> **Note**: This is part one (of three) of creating a concept for file identifiers. Part two can be found [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder), part three [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT).
 
 Direct sharing, i.e. sharing files and directories on the path they are, requires a lot of work to be consistent
 over all clients and sharers. See the following directory structures on `Client1` resp. `Client2` which belong to different users:
