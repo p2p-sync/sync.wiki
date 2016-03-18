@@ -24,4 +24,5 @@
 * [Non-Blocking Background Syncer](https://github.com/p2p-sync/sync/wiki/Non-Blocking-Background-Syncer)
 
 # Brainstorming & Discussions
+* [Background Synchronisation Task](https://github.com/p2p-sync/sync/wiki/Synchronisation-Background-Task)
 * [Shared Folder](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Shared-Folder)
