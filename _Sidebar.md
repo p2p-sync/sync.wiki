@@ -18,6 +18,7 @@
 * [Object Store](https://github.com/p2p-sync/sync/wiki/Object-Store)
 
 # Documentation
+* [File Exchanges](https://github.com/p2p-sync/sync/wiki/File-Exchanges)
 * [File Identifiers](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT)
 * [Non-Blocking Background Syncer](https://github.com/p2p-sync/sync/wiki/Non-Blocking-Background-Syncer)
 
