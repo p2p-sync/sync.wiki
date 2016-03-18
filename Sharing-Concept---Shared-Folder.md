@@ -1,4 +1,3 @@
-# Sharing Concept - Shared Folder
 
 ## Overview
 
