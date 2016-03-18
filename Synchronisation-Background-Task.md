@@ -1,4 +1,4 @@
-# Synchronisation Background Task
+> Note: This is part one of two of creating an approach for a background synchronisation task. Part two can be found [here](https://github.com/p2p-sync/sync/wiki/Non-Blocking-Background-Syncer)
 
 To resolve possible sync inconsistency amongst clients, a background task synchronises the folder with all clients in certain intervals (currently every 10 minutes).
 
