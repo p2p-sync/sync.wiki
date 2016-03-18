@@ -1,3 +1,4 @@
+> **Note**: This is part two (of three) of creating a concept for file identifiers. Part one can be found [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Direct-Sharing), part three [here](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT)
 
 ## Overview
 
