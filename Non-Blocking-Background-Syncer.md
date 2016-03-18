@@ -1,3 +1,5 @@
+> **Note**: This is part two of creating an approach for a background synchronisation task. Part one can be found [here](https://github.com/p2p-sync/sync/wiki/Synchronisation-Background-Task)
+
 To avoid the procedure of electing a master client amongst all online clients, another approach for syncing 
 the client has to be developed. 
 
@@ -87,6 +89,4 @@ Once, we have made all changes to the disk, we can safely restart the event aggr
 
 ### 6. Compare disk with merged Object Store
 After restarting the event aggregator, we have to check, that no events are lost during the time between stopping and restarting the event aggregator. To make this happen, we will finally compare the local state of the disk and the state stored in the merged object store. For any file, which has a different hash or was removed, we propagate the event to all other clients.
-
-
 
