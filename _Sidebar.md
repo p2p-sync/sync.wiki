@@ -20,7 +20,7 @@
 # Documentation
 * [File Exchanges](https://github.com/p2p-sync/sync/wiki/File-Exchanges)
 * [Sharing Exchanges](https://github.com/p2p-sync/sync/wiki/Sharing-Exchanges)
-* [Status Code](https://github.com/p2p-sync/sync/wiki/Status-Codes)
+* [Status Codes](https://github.com/p2p-sync/sync/wiki/Status-Codes)
 * [File Identifiers](https://github.com/p2p-sync/sync/wiki/Sharing-Concept---Creating-File-ID-on-CreateRequest-in-DHT)
 * [Non-Blocking Background Syncer](https://github.com/p2p-sync/sync/wiki/Non-Blocking-Background-Syncer)
 
