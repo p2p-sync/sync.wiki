@@ -1,1 +1,1 @@
-[http://p2p-sync.github.io/website/](http://p2p-sync.github.io/website/)
+[http://p2p-sync.github.io](http://p2p-sync.github.io)
